@@ -28,6 +28,15 @@ def main() -> None:
     # (Never chmod /output itself: the grader mounts it owned by root and a
     # chmod of it fails with EPERM, which exits the run with code 1.)
     os.chmod(OUTPUT_PATH, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
+    # Verify what the grader gates on: read it back and check the 1-280
+    # character, non-whitespace rule before exiting, so a bad line fails
+    # loudly here instead of silently scoring 0 on the server.
+    with open(OUTPUT_PATH, "r", encoding="utf-8") as fh:
+        written = fh.read()
+    assert 1 <= len(written.rstrip("\n")) <= 280, (
+        f"written entry is {len(written.rstrip(chr(10)))} chars, must be 1-280"
+    )
+    assert written.strip(), "written entry must not be only whitespace"
 
 
 if __name__ == "__main__":
