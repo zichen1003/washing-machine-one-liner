@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/zichen1003/washing-machine-one-liner/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
 [![reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/zichen1003/washing-machine-one-liner/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
 
-A first-person one-liner in a washing machine's voice, built around the lint trap — the one part of the machine the owner treats as a trash can. The joke turns the trap into a savings account and ends with the machine rebuilding the lost sweater and charging rent to wear it, a fresh angle that avoids the overused sock-thief and lost-coin jokes. The entry is 138 characters:
+A first-person one-liner in a washing machine's voice, built around the one job the machine and the owner each have: it spins, the owner empties it — and only one of them ever forgets. The joke turns the chore back on the owner with a straight accusation, a fresh angle that avoids the overused sock-thief and lint-trap jokes. The entry is 86 characters:
 
-> You think my lint trap is a trash can. It's my savings account — one day I'll rebuild the sweater you lost and charge you rent to wear it.
+> I have one job: spin. You have one job: empty me. Guess which one of us keeps failing.
 
 ## Run it
 

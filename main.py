@@ -10,8 +10,8 @@ import os
 import stat
 
 LINE = (
-    "You think my lint trap is a trash can. It's my savings account — "
-    "one day I'll rebuild the sweater you lost and charge you rent to wear it."
+    "I have one job: spin. You have one job: empty me. "
+    "Guess which one of us keeps failing."
 )
 
 OUTPUT_DIR = "/output"
